@@ -19,7 +19,7 @@ jobs:
 # This workflow contains a single job names 'build-and-test
   build-and-test:
 #  The runner environment to use
-    runs-on: ubuntu_latest
+    runs-on: ubuntu-latest
 
 # Steps contain CLI commands (via run) and actions (via uses)
 # Each step begins with a hyphen
